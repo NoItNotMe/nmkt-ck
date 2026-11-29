@@ -100,13 +100,13 @@ export default function App() {
       );
       document.title = currentItem
         ? `${currentItem.title} · ${currentItem.subtitle ?? 'Công cụ'}`
-        : 'Công cụ · Nhập môn kỹ thuật nhóm 3';
+        : 'Công cụ · NMKT nhóm 3';
     } else if (activeSection === 'groups') {
-      document.title = 'Công cụ · Nhập môn kỹ thuật nhóm 3';
+      document.title = 'Công cụ · NMKT nhóm 3';
     } else if (activeSection === 'reference') {
-      document.title = 'Tham khảo · Nhập môn kỹ thuật nhóm 3';
+      document.title = 'Tham khảo · NMKT nhóm 3';
     } else {
-      document.title = 'Nhập môn kỹ thuật nhóm 3';
+      document.title = 'NMKT nhóm 3';
     }
   }, [activeSection, selectedGroupSubpage]);
 
