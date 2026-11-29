@@ -100,13 +100,13 @@ export default function App() {
       );
       document.title = currentItem
         ? `${currentItem.title} · ${currentItem.subtitle ?? 'Công cụ'}`
-        : 'Công cụ · Trang web cá nhân';
+        : 'Công cụ · Nhập môn kỹ thuật nhóm 3';
     } else if (activeSection === 'groups') {
-      document.title = 'Công cụ · Trang web cá nhân';
+      document.title = 'Công cụ · Nhập môn kỹ thuật nhóm 3';
     } else if (activeSection === 'reference') {
-      document.title = 'Tham khảo · Trang web cá nhân';
+      document.title = 'Tham khảo · Nhập môn kỹ thuật nhóm 3';
     } else {
-      document.title = 'Trang web cá nhân';
+      document.title = 'Nhập môn kỹ thuật nhóm 3';
     }
   }, [activeSection, selectedGroupSubpage]);
 
